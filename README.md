@@ -8,3 +8,9 @@
 > 한글을 제대로 표시하려면 Wii U 시스템 폰트의 변경이 필요합니다. (유튜브 등에서 Wii U 메뉴 한글패치 등을 받아서 적용하셨으면 이미 변경된 것이므로 무시하셔도 됩니다.)
 
 * This project was created with the help of an AI
+
+## 미리 보기
+
+![preview1](images/preview1.png)
+![preview2](images/preview2.png)
+![preview3](images/preview3.png)
