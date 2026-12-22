@@ -12,5 +12,4 @@
 ## 미리 보기
 
 ![preview1](images/preview1.png)
-![preview2](images/preview2.png)
 ![preview3](images/preview3.png)
